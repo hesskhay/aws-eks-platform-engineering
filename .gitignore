@@ -1,5 +1,3 @@
-cat >> .gitignore <<'EOF'
-
 # AWS credentials
 .aws/
 credentials
@@ -14,6 +12,13 @@ tfplan
 *.tfvars
 *.tfvars.json
 crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
 
 # Kubernetes credentials
 .kube/
@@ -43,5 +48,3 @@ venv/
 # Local IDE files
 .vscode/
 .idea/
-
-EOF
