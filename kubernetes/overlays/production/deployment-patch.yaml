@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: products
+  namespace: marketplace
+
+spec:
+  replicas: 3
+
+  template:
+    spec:
+      containers:
+        - name: products
+
+          env:
+            - name: APP_ENV
+              value: production
+
+            - name: LOG_LEVEL
+              value: INFO
+
+          resources:
+            requests:
+              cpu: 200m
+              memory: 256Mi
+
+            limits:
+              cpu: 1000m
+              memory: 512Mi
