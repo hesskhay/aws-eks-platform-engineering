@@ -8,3 +8,7 @@ resources:
 
 patches:
   - path: deployment-patch.yaml
+
+images:
+  - name: marketplace-products
+    newTag: v2

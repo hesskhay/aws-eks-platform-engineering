@@ -35,7 +35,7 @@ def home():
     return {
         "application": "Marketplace API",
         "environment": APP_ENV,
-        "version": "1.0.0"
+        "version": "2.0.0"
     }
 
 
