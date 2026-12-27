@@ -12,3 +12,8 @@ patches:
 images:
   - name: marketplace-products
     newTag: v2
+
+configMapGenerator:
+  - name: products-config
+    envs:
+      - application.env
