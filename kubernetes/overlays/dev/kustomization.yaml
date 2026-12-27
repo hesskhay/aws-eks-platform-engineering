@@ -5,6 +5,8 @@ namespace: marketplace-dev
 
 resources:
   - ../../base
+  - resourcequota.yaml
+  - limitrange.yaml
 
 patches:
   - path: deployment-patch.yaml
