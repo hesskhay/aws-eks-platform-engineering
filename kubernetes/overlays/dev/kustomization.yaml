@@ -11,7 +11,7 @@ resources:
 
 patches:
   - path: deployment-patch.yaml
-    path: namespace-security-patch.yaml
+  - path: namespace-security-patch.yaml
 
 images:
   - name: marketplace-products
