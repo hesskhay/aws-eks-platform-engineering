@@ -8,3 +8,4 @@ resources:
 
 patches:
   - path: deployment-patch.yaml
+    path: namespace-security-patch.yaml
