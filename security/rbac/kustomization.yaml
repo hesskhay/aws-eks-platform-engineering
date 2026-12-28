@@ -1,0 +1,11 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - developer-role.yaml
+  - developer-rolebinding.yaml
+  - sre-clusterrole.yaml
+  - sre-clusterrolebinding.yaml
+  - monitoring-serviceaccount.yaml
+  - monitoring-role.yaml
+  - monitoring-rolebinding.yaml
