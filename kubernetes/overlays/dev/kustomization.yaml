@@ -8,6 +8,7 @@ resources:
   - resourcequota.yaml
   - limitrange.yaml
   - serviceaccount.yaml
+  - ingress.yaml
 
 patches:
   - path: deployment-patch.yaml
