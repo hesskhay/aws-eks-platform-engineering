@@ -81,6 +81,27 @@ echo "===== Restoring NetworkPolicies ====="
 
 k apply -k security/networkpolicies
 
+echo "===== Installing Metrics Server ====="
+
+helm repo add metrics-server \
+    https://kubernetes-sigs.github.io/metrics-server/ \
+    --force-update
+
+helm repo update metrics-server
+
+helm upgrade --install metrics-server \
+    metrics-server/metrics-server \
+    --kube-context "$CONTEXT" \
+    --version 3.13.0 \
+    --namespace kube-system \
+    -f helm/metrics-server/values.yaml \
+    --wait \
+    --timeout 5m
+
+k wait --for=condition=Available \
+    apiservice/v1beta1.metrics.k8s.io \
+    --timeout=180s
+
 echo "===== Deploying development workloads ====="
 
 k apply -k kubernetes/overlays/dev

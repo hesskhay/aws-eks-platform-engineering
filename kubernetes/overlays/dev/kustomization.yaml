@@ -9,6 +9,7 @@ resources:
   - limitrange.yaml
   - serviceaccount.yaml
   - ingress.yaml
+  - hpa.yaml
 
 patches:
   - path: deployment-patch.yaml
