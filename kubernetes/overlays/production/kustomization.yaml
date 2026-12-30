@@ -5,6 +5,7 @@ namespace: marketplace-production
 
 resources:
   - ../../base
+  - pdb.yaml
 
 patches:
   - path: deployment-patch.yaml

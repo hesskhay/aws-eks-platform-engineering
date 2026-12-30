@@ -1,0 +1,10 @@
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: products-pdb
+  namespace: marketplace-production
+spec:
+  minAvailable: 2
+  selector:
+    matchLabels:
+      app: products
